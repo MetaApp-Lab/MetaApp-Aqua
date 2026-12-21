@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Plane3D" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#070C11</item>
+        <item name="android:navigationBarColor">#070C11</item>
+        <item name="android:windowBackground">#070C11</item>
+        <item name="android:colorAccent">#9EEDFA</item>
+    </style>
+</resources>

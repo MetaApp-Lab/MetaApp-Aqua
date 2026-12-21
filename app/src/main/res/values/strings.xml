@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">水槽シミュレーター</string>
+    <string name="title_water">AQUA</string>
+    <string name="subtitle_water">水面シミュレーション</string>
+    <string name="hint_tilt">ドラッグで回転・ピンチでズーム\n端末を傾けたり、水面をタップして波を起こせます</string>
+    <string name="hint_touch">ドラッグで回転・ピンチでズーム\n水面をタップすると波が広がります</string>
+    <string name="switch_view">視点を切り替え</string>
+    <string name="view_oblique">斜めからの視点</string>
+    <string name="view_side">横からの視点</string>
+    <string name="view_top">真上からの視点</string>
+    <string name="level_water">水平に戻す</string>
+    <string name="water_surface">ガラス水槽。タップすると波が広がります</string>
+    <string name="render_error">この端末では水面の描画を開始できませんでした。</string>
+    <string name="guide">操作方法</string>
+    <string name="panel_close">閉じる</string>
+    <string name="guide_duck">アヒルを浮かべる・取り除く</string>
+    <string name="guide_drop">選んだ石を落とす（最大4個）</string>
+    <string name="guide_view">斜め・横・真上に視点を切り替える</string>
+    <color name="panel_accent">#8FE5EA</color>
+    <string name="selected_stone">石を選ぶ（%1$s）</string>
+    <string name="choose_stone">石を選ぶ</string>
+    <string name="drop_stone">石を落とす</string>
+    <string name="stone_limit">石は4個までです。「水平に戻す」で取り除けます。</string>
+    <string name="reset_note">「水平に戻す」で波を消し、石とアヒルを取り除きます。</string>
+    <string name="duck_add">アヒルを浮かべる</string>
+    <string name="duck_remove">アヒルを取り除く</string>
+    <string-array name="stone_names">
+        <item>川石</item>
+        <item>花崗岩</item>
+        <item>粘板岩</item>
+    </string-array>
+</resources>

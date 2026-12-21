@@ -1,0 +1,19 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:background="@drawable/aqua_panel_surface"
+    android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingTop="12dp" android:paddingBottom="16dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <TextView android:id="@+id/panel_title" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:paddingStart="12dp" android:paddingEnd="4dp"
+            android:fontFamily="sans-serif-medium" android:textSize="20sp" android:textColor="#ECFAFF" />
+        <ImageButton android:id="@+id/panel_close" android:layout_width="48dp" android:layout_height="48dp"
+            android:src="@drawable/ic_close" android:contentDescription="@string/panel_close"
+            android:background="?android:attr/selectableItemBackgroundBorderless" />
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp">
+        <LinearLayout android:id="@+id/panel_rows" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:id="@+id/panel_intro" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:padding="12dp" android:lineSpacingExtra="5dp" android:textSize="14sp" android:textColor="#AED0DF" android:visibility="gone" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

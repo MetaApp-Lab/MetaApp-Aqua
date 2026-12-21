@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#070C11">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:minHeight="48dp" android:text="@string/title_water"
+        android:textColor="#E6F4FA" android:textSize="21sp" android:fontFamily="sans-serif-light" android:letterSpacing="0.18" />
+    <FrameLayout android:id="@+id/water_stage" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <TextView android:id="@+id/render_error" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_gravity="center" android:layout_margin="24dp"
+            android:gravity="center" android:visibility="gone" android:text="@string/render_error"
+            android:textSize="15sp" android:textColor="#E6F4FA" />
+    </FrameLayout>
+    <LinearLayout android:id="@+id/tools_bar" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp"
+        android:paddingStart="8dp" android:paddingEnd="8dp" android:background="#0B161F">
+        <ImageButton style="@style/AquaTool" android:id="@+id/duck_toggle" android:src="@drawable/ic_duck" android:contentDescription="@string/duck_add" />
+        <ImageButton style="@style/AquaTool" android:id="@+id/stone_choice" android:src="@drawable/ic_stones" android:contentDescription="@string/choose_stone" />
+        <ImageButton style="@style/AquaTool" android:id="@+id/stone_drop" android:src="@drawable/ic_drop" android:contentDescription="@string/drop_stone" />
+        <ImageButton style="@style/AquaTool" android:id="@+id/perspective" android:src="@drawable/ic_view" android:contentDescription="@string/switch_view" />
+        <ImageButton style="@style/AquaTool" android:id="@+id/level" android:src="@drawable/ic_reset" android:contentDescription="@string/level_water" />
+        <ImageButton style="@style/AquaTool" android:id="@+id/guide" android:src="@drawable/ic_help" android:contentDescription="@string/guide" />
+    </LinearLayout>
+</LinearLayout>

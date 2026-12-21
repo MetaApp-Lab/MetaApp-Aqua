@@ -1,0 +1,4 @@
+Rubber Duck — Grab3D
+https://grab3d.com/models/toys/rubber-duck/
+License: CC0 1.0 Universal — https://creativecommons.org/publicdomain/zero/1.0/
+AQUA converts the geometry to its aquarium coordinate system and packs it for GPU ray intersections. Color, normal and roughness maps come from the source GLB.
